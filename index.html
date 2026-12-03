@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Smart Campus</title>
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="layout">
+
+  <aside class="sidebar">
+<h2 class="brand-title">
+  <span class="brand-mark">SC</span>
+  <span>Smart Campus<br>Management System</span>
+</h2>
+
+    <nav>
+      <a href="#">Dashboard</a>
+      <a href="#">Attendance</a>
+      <a href="#">Assignments</a>
+      <a href="#">Results</a>
+      <a href="#">Courses</a>
+      <a href="#">Notices</a>
+      <a href="#">Events</a>
+      <a href="#">Events</a>
+      <a href="#">People</a>
+      <a href="#">Departments</a>
+      <a href="#">Analytics</a>
+      <a href="#">Campus Assistant</a>
+    </nav>
+    <a class="role-link" href="pages/login.html">Change role</a>
+  </aside>
+
+<main class="main-content">
+  <h1>Dashboard</h1>
+  <p>Welcome to Smart Campus Management System.</p>
+
+  <section class="summary-boxes">
+
+    <article class="summary-box">
+      <h3>Total Students</h3>
+      <p>500</p>
+    </article>
+
+    <article class="summary-box">
+      <h3>Teachers</h3>
+      <p>35</p>
+    </article>
+
+    <article class="summary-box">
+      <h3>Present Today</h3>
+      <p>420</p>
+    </article>
+
+    <article class="summary-box">
+      <h3>New Notices</h3>
+      <p>6</p>
+    </article>
+
+  </section>
+
+
+  <section class="activity">
+    <h2>Recent Activity</h2>
+    <input
+  type="search"
+  id="activitySearch"
+  placeholder="Search activities..."
+  <button type="button" id="exportActivities">
+  Download Activity CSV
+</button>
+<button type="button" id="markDemoAttendance">
+  Mark Demo Attendance
+</button>
+<button type="button" id="addDemoNotice">
+  Add Demo Notice
+</button>
+<button type="button" id="clearDemoNotices">
+  Clear Saved Demo Notices
+</button>
+<button type="button" id="editDemoNotice">
+  Edit Latest Demo Notice
+</button>
+>
+    <table>
+      <thead>
+        <tr>
+          <th>Activity</th>
+          <th>Details</th>
+          <th>Status</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <tr>
+          <td>Computer Science class</td>
+          <td>Room 204</td>
+          <td>Scheduled</td>
+        </tr>
+        <tr>
+          <td>Database assignment</td>
+          <td>Due this week</td>
+          <td>Pending</td>
+        </tr>
+        <tr>
+          <td>Library notice</td>
+          <td>New opening hours</td>
+          <td>Published</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+</main>
+</div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
